@@ -21,7 +21,7 @@ export function AltaiHero() {
         {/* eslint-disable @next/next/no-img-element */}
         <img
           src="/images/altai-hero.png"
-          alt="Pure Himalayan Shilajit resin mountains — misty snow-capped peaks with turquoise glacial river in morning light"
+          alt="Pure Altai Shilajit resin from the Siberian mountains — misty snow-capped peaks with turquoise glacial river in morning light"
           width={1920}
           height={1080}
           className="altai-hero-zoom size-full object-cover"
@@ -42,7 +42,7 @@ export function AltaiHero() {
           <div className="altai-hero-fade max-w-[44rem]">
             <p className="mb-6 flex items-center gap-3 text-xs font-medium uppercase tracking-[0.24em] text-[#D4AF37]">
               <span className="h-px w-8 bg-[#D4AF37]" />
-              Premium Purified Himalayan Mineral Resin
+              Premium Purified Siberian Mineral Resin
             </p>
 
             <h1
@@ -50,7 +50,7 @@ export function AltaiHero() {
               className="font-serif text-[2.75rem] font-semibold leading-[1.02] text-[#F4F6F4] sm:text-6xl lg:text-[5.25rem]"
               style={{ textWrap: 'balance' }}
             >
-              Pure Himalayan Shilajit Resin.
+              Pure Altai Shilajit Resin.
               <br />
               <span className="italic text-[#D4AF37]">Natural Energy</span> from the Peaks.
             </h1>
@@ -59,8 +59,9 @@ export function AltaiHero() {
               className="mt-6 max-w-[36rem] text-base leading-relaxed text-[#F4F6F4]/75 sm:text-lg"
               style={{ textWrap: 'pretty' }}
             >
-              An organic shilajit supplement rich in fulvic acid and 85+ ionic trace minerals. Sun-dried, gold grade, and
-              third-party lab tested (COA) for natural energy, focus and daily hormone balance.
+              An organic shilajit supplement rich in fulvic acid and 85+ ionic trace minerals, hand-harvested in the
+              Altai Mountains of Siberia. Sun-dried, gold grade, and third-party lab tested (COA) for natural energy,
+              focus and daily hormone balance.
             </p>
 
             <ul className="mt-7 flex flex-wrap gap-2.5" aria-label="Key benefits">

@@ -23,15 +23,15 @@ const siteUrl = 'https://altaishilajitbio.com'
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'Pure Himalayan Shilajit Resin & Gummies | Lab-Tested US Supplement',
+    default: 'Pure Shilajit Resin | Lab-Tested US Supplement',
     template: '%s – Altai Labs',
   },
   description:
-    'Discover the health benefits of pure, third-party lab-tested Himalayan Shilajit. Rich in fulvic acid and 85+ trace minerals for natural energy, focus, testosterone, and hormone balance.',
+    'Discover the health benefits of pure, third-party lab-tested Altai Shilajit resin. Rich in fulvic acid and 85+ trace minerals for natural energy, focus, testosterone, and hormone balance.',
   keywords: [
-    'pure himalayan shilajit',
-    'shilajit resin',
-    'shilajit gummies',
+    'pure altai shilajit',
+    'pure shilajit resin',
+    'pure shilajit',
     'organic shilajit supplement',
     'third-party lab tested shilajit',
     'shilajit benefits for men',
@@ -53,9 +53,9 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: siteUrl,
     siteName: 'Altai Labs',
-    title: 'Pure Himalayan Shilajit Resin & Gummies | Lab-Tested US Supplement',
+    title: 'Pure Shilajit Resin | Lab-Tested US Supplement',
     description:
-      'Discover the health benefits of pure, third-party lab-tested Himalayan Shilajit. Rich in fulvic acid and 85+ trace minerals for natural energy, focus, testosterone, and hormone balance.',
+      'Discover the health benefits of pure, third-party lab-tested Altai Shilajit resin. Rich in fulvic acid and 85+ trace minerals for natural energy, focus, testosterone, and hormone balance.',
     images: [
       {
         url: '/images/altai-hero.png',
@@ -67,9 +67,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Pure Himalayan Shilajit Resin & Gummies | Lab-Tested US Supplement',
+    title: 'Pure Shilajit Resin | Lab-Tested US Supplement',
     description:
-      'Discover the health benefits of pure, third-party lab-tested Himalayan Shilajit. Rich in fulvic acid and 85+ trace minerals for natural energy, focus, testosterone, and hormone balance.',
+      'Discover the health benefits of pure, third-party lab-tested Altai Shilajit resin. Rich in fulvic acid and 85+ trace minerals for natural energy, focus, testosterone, and hormone balance.',
     images: ['/images/altai-hero.png'],
   },
   icons: {

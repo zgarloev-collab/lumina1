@@ -16,7 +16,7 @@ export function AltaiSource() {
             {/* eslint-disable @next/next/no-img-element */}
             <img
               src="/images/altai-source.png"
-              alt="Dark glossy pure Himalayan shilajit resin forming in ancient mountain rock crevices, sun-dried at high altitude among wild alpine herbs"
+              alt="Dark glossy pure Altai shilajit resin forming in ancient Siberian mountain rock crevices, sun-dried at high altitude among wild alpine herbs"
               width={1200}
               height={1500}
               loading="lazy"
@@ -39,14 +39,14 @@ export function AltaiSource() {
               className="font-serif text-[2.25rem] font-semibold leading-[1.05] text-[#F4F6F4] sm:text-5xl lg:text-[3.75rem]"
               style={{ textWrap: 'balance' }}
             >
-              Born in <span className="italic text-[#D4AF37]">the Himalayas</span>
+              Born in <span className="italic text-[#D4AF37]">the Altai Mountains</span>
             </h2>
 
             <div className="mt-6 space-y-4 text-base leading-relaxed text-[#F4F6F4]/70">
               <p style={{ textWrap: 'pretty' }}>
-                High in the Himalayan range, where the air thins and glaciers carve the stone, a rare ayurvedic
-                adaptogen forms over centuries. Ancient alpine plants decompose deep inside rock crevices, compressed
-                by mountain pressure and slowly enriched by mineral-laden glacial waters.
+                High in the Altai Mountains of Siberia, where the air thins and glaciers carve the stone, a rare
+                ayurvedic adaptogen forms over centuries. Ancient alpine plants decompose deep inside rock crevices,
+                compressed by mountain pressure and slowly enriched by mineral-laden glacial waters.
               </p>
               <p style={{ textWrap: 'pretty' }}>
                 Each summer, as the sun warms the cliffs, the resin seeps to the surface. We harvest it by hand above

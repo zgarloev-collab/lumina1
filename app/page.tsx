@@ -9,9 +9,9 @@ import type { Metadata } from 'next'
 const siteUrl = 'https://altaishilajitbio.com'
 
 export const metadata: Metadata = {
-  title: 'Pure Himalayan Shilajit Resin & Gummies | Lab-Tested US Supplement',
+  title: 'Pure Shilajit Resin | Lab-Tested US Supplement',
   description:
-    'Discover the health benefits of pure, third-party lab-tested Himalayan Shilajit. Rich in fulvic acid and 85+ trace minerals for natural energy, focus, testosterone, and hormone balance.',
+    'Discover the health benefits of pure, third-party lab-tested Altai Shilajit resin. Rich in fulvic acid and 85+ trace minerals for natural energy, focus, testosterone, and hormone balance.',
   alternates: {
     canonical: '/',
   },
@@ -22,7 +22,7 @@ const productJsonLd = {
   '@type': 'Product',
   name: 'Pure Altai Shilajit Resin — Gold Grade, Sun-Dried',
   description:
-    'Organic shilajit supplement in its pure resin form: sun-dried, gold grade, and third-party lab tested (COA) for heavy metals. Rich in fulvic acid, humic acid and 85+ ionic trace minerals for natural energy, focus, testosterone support and hormone balance.',
+    'Organic shilajit supplement in its pure resin form: hand-harvested in the Altai Mountains of Siberia, sun-dried, gold grade, and third-party lab tested (COA) for heavy metals. Rich in fulvic acid, humic acid and 85+ ionic trace minerals for natural energy, focus, testosterone support and hormone balance.',
   image: product.images.map((image) => `${siteUrl}${image.src}`),
   brand: { '@type': 'Brand', name: 'Altai Labs' },
   category: 'Health & Beauty > Health Care > Supplements',

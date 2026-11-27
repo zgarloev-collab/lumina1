@@ -48,7 +48,7 @@ const faqs = [
   {
     question: 'What is Shilajit and what is it good for?',
     answer:
-      'Shilajit is a black-brown mineral resin that forms over centuries in high mountain rock, traditionally used in Ayurveda as an adaptogen. Our pure Himalayan shilajit is rich in fulvic acid, humic acid and 85+ ionic trace minerals that support natural energy and focus, mitochondrial function, and daily mineral replenishment.',
+      'Shilajit is a black-brown mineral resin that forms over centuries in high mountain rock, traditionally used in Ayurveda as an adaptogen. Our pure Altai shilajit from Siberia is rich in fulvic acid, humic acid and 85+ ionic trace minerals that support natural energy and focus, mitochondrial function, and daily mineral replenishment.',
   },
   {
     question: 'What are the main Shilajit benefits for men and women?',
@@ -71,9 +71,14 @@ const faqs = [
       'Purified, third-party lab tested shilajit is considered safe for healthy adults. Raw, unprocessed resin can contain heavy metals, which is why every Altai batch is independently verified for lead, mercury, arsenic and cadmium, with a certificate of analysis (COA) available for each. Mild digestive upset can occur; start with a smaller dose.',
   },
   {
-    question: 'How to test if Himalayan Shilajit is pure?',
+    question: 'Altai vs. Himalayan shilajit: how does pure Altai shilajit compare?',
     answer:
-      'Genuine resin dissolves fully in warm water leaving no gritty residue, firms up in the cold and softens with warmth, and has an earthy, smoky aroma. The most reliable check is a third-party lab test: always buy brands that publish a certificate of analysis (COA) for heavy metals and fulvic acid content.',
+      'Himalayan shilajit is the most searched variety, but Altai shilajit from Siberia is a comparable high-altitude resin. Both form the same way — alpine plants compressed in mountain rock — and quality depends on purification and testing, not the range. Independent labs show well-sourced Altai resin matches Himalayan shilajit for fulvic acid and 85+ trace mineral content, and ours is third-party lab tested (COA) batch by batch.',
+  },
+  {
+    question: 'How to test if Shilajit is pure?',
+    answer:
+      'Genuine resin — whether from the Altai Mountains or the Himalayas — dissolves fully in warm water leaving no gritty residue, firms up in the cold and softens with warmth, and has an earthy, smoky aroma. The most reliable check is a third-party lab test: always buy brands that publish a certificate of analysis (COA) for heavy metals and fulvic acid content.',
   },
   {
     question: 'Can I take Shilajit with Ashwagandha or Sea Moss?',
@@ -195,7 +200,7 @@ export function AltaiReviewsFaq() {
               Shilajit benefits, dosage &amp; <span className="italic text-[#D4AF37]">purity</span>
             </h2>
             <p className="mt-4 text-[15px] leading-relaxed text-[#F4F6F4]/60" style={{ textWrap: 'pretty' }}>
-              Everything US customers ask about pure Himalayan shilajit — answered. Still curious? Our team replies to
+              Everything US customers ask about pure Altai shilajit — answered. Still curious? Our team replies to
               every message within one business day.
             </p>
           </Reveal>

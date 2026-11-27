@@ -51,7 +51,7 @@ export function AltaiFeatures() {
             <span className="italic text-[#B08C22]">Proven by Nature.</span>
           </h2>
           <p className="mt-5 text-base text-[#1E2522]/65 sm:text-lg" style={{ textWrap: 'pretty' }}>
-            Three uncompromising standards behind every jar of Altai pure Himalayan shilajit.
+            Three uncompromising standards behind every jar of Altai pure shilajit.
           </p>
         </Reveal>
 

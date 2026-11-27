@@ -41,7 +41,7 @@ export function AltaiRitual() {
               {/* eslint-disable @next/next/no-img-element */}
               <img
                 src="/images/product-jar.png"
-                alt="Pure Himalayan Shilajit resin jar in black glass with matte black lid, rich in fulvic acid, on a frosted stone surface in warm morning light"
+                alt="Pure Altai Shilajit resin jar in black glass with matte black lid, rich in fulvic acid, on a frosted stone surface in warm morning light"
                 width={1024}
                 height={820}
                 loading="lazy"
