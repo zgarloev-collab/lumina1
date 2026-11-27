@@ -19,8 +19,7 @@ export const product = {
   rating: 5,
   reviewCount: 142,
   variants: [
-    { id: '50g', label: '50g', note: 'Standard', price: 49, stripePriceId: 'price_1UNyc2Dl7OTnai9grfyOIVcA' },
-    { id: '100g', label: '100g', note: 'Value Pack - Save 15%', price: 83.3, compareAtPrice: 98, stripePriceId: 'price_1UNynyDl7OTnai9gRaRAxCod' },
+    { id: '50g', label: '50g', price: 29.99, stripePriceId: 'price_1UNyc2Dl7OTnai9grfyOIVcA' },
   ] satisfies ProductVariant[],
   images: [
     {

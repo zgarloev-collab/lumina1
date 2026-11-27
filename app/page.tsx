@@ -33,20 +33,13 @@ const productJsonLd = {
     bestRating: '5',
   },
   offers: {
-    '@type': 'AggregateOffer',
+    '@type': 'Offer',
     url: siteUrl,
+    price: '29.99',
     priceCurrency: 'USD',
-    lowPrice: Math.min(...product.variants.map((variant) => variant.price)),
-    highPrice: Math.max(...product.variants.map((variant) => variant.price)),
-    offerCount: product.variants.length,
-    offers: product.variants.map((variant) => ({
-      '@type': 'Offer',
-      name: `Pure Altai Shilajit Resin ${variant.label}`,
-      price: variant.price,
-      priceCurrency: 'USD',
-      availability: 'https://schema.org/InStock',
-      url: siteUrl,
-    })),
+    availability: 'https://schema.org/InStock',
+    itemCondition: 'https://schema.org/NewCondition',
+    name: 'Pure Altai Shilajit Resin 50g Jar',
   },
 }
 

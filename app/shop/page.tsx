@@ -4,18 +4,18 @@ import { ProductBuyBox } from '@/components/product/buy-box'
 import { ProductDetailsTabs } from '@/components/product/details-tabs'
 
 export const metadata: Metadata = {
-  title: 'Shop Pure Altai Shilajit Resin (50g & 100g) | Premium Quality',
+  title: 'Shop Pure Altai Shilajit Resin 50g | Lab-Tested Quality',
   description:
-    'Order raw Altai shilajit mineral resin in premium UV-protective black glass jars. Independent third-party laboratory tested for safe heavy metal clearance. Choose 50g Standard or 100g Value Pack. Free shipping included.',
+    'Order pure Altai shilajit mineral resin in a premium UV-protective black glass 50g jar — $29.99. Independent third-party laboratory tested for heavy metal clearance. Free shipping included.',
   alternates: {
     canonical: '/shop',
   },
   openGraph: {
     type: 'website',
     url: 'https://altaishilajitbio.com/shop',
-    title: 'Shop Pure Altai Shilajit Resin (50g & 100g) | Premium Quality – Altai Labs',
+    title: 'Shop Pure Altai Shilajit Resin 50g | Lab-Tested Quality – Altai Labs',
     description:
-      'Order raw Altai shilajit mineral resin in premium UV-protective black glass jars. Independent third-party laboratory tested for safe heavy metal clearance. Choose 50g Standard or 100g Value Pack. Free shipping included.',
+      'Order pure Altai shilajit mineral resin in a premium UV-protective black glass 50g jar — $29.99. Independent third-party laboratory tested for heavy metal clearance. Free shipping included.',
     images: [
       {
         url: '/images/product-jar.png',

@@ -13,17 +13,13 @@ import { useCart, formatPrice } from './cart-context'
  */
 
 const PAYMENT_LINK_50G = 'https://buy.stripe.com/00waEX8z37AA3p7baEdby00'
-const PAYMENT_LINK_100G = 'https://buy.stripe.com/9B67sL2aF9IIf7P0w0dby01'
 
 function getCheckoutUrl(items: { variantId: string }[]): string | null {
   if (items.length === 0) return null
 
-  const has100g = items.some((item) => item.variantId === '100g')
   const has50g = items.some((item) => item.variantId === '50g')
 
-  if (has100g) return PAYMENT_LINK_100G
-  if (has50g) return PAYMENT_LINK_50G
-  return null
+  return has50g ? PAYMENT_LINK_50G : null
 }
 
 export function CartDrawer() {
