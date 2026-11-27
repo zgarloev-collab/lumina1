@@ -23,21 +23,24 @@ const siteUrl = 'https://altaishilajitbio.com'
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'Pure Altai Shilajit Resin | 100% Organic Mineral Supplement – Altai Labs',
+    default: 'Pure Himalayan Shilajit Resin & Gummies | Lab-Tested US Supplement',
     template: '%s – Altai Labs',
   },
   description:
-    'Buy authentic Altai shilajit resin ethically hand-harvested at 3,000m in Siberia. Packed with 85+ trace minerals and rich fulvic acid for raw daily energy, sharp deep-work focus, and immune support. Free worldwide shipping always.',
+    'Discover the health benefits of pure, third-party lab-tested Himalayan Shilajit. Rich in fulvic acid and 85+ trace minerals for natural energy, focus, testosterone, and hormone balance.',
   keywords: [
-    'Altai shilajit',
+    'pure himalayan shilajit',
     'shilajit resin',
-    'organic shilajit',
-    'pure shilajit',
-    'Siberian shilajit',
+    'shilajit gummies',
+    'organic shilajit supplement',
+    'third-party lab tested shilajit',
+    'shilajit benefits for men',
+    'shilajit benefits for women',
     'fulvic acid',
-    'trace minerals',
-    'mineral supplement',
-    'Altai Labs',
+    '85+ ionic trace minerals',
+    'ayurvedic adaptogen',
+    'testosterone support',
+    'natural energy and focus',
   ],
   authors: [{ name: 'Altai Labs' }],
   creator: 'Altai Labs',
@@ -50,9 +53,9 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: siteUrl,
     siteName: 'Altai Labs',
-    title: 'Pure Altai Shilajit Resin | 100% Organic Mineral Supplement – Altai Labs',
+    title: 'Pure Himalayan Shilajit Resin & Gummies | Lab-Tested US Supplement',
     description:
-      'Buy authentic Altai shilajit resin ethically hand-harvested at 3,000m in Siberia. Packed with 85+ trace minerals and rich fulvic acid for raw daily energy, sharp deep-work focus, and immune support. Free worldwide shipping always.',
+      'Discover the health benefits of pure, third-party lab-tested Himalayan Shilajit. Rich in fulvic acid and 85+ trace minerals for natural energy, focus, testosterone, and hormone balance.',
     images: [
       {
         url: '/images/altai-hero.png',
@@ -64,9 +67,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Pure Altai Shilajit Resin | 100% Organic Mineral Supplement – Altai Labs',
+    title: 'Pure Himalayan Shilajit Resin & Gummies | Lab-Tested US Supplement',
     description:
-      'Buy authentic Altai shilajit resin ethically hand-harvested at 3,000m in Siberia. 85+ trace minerals, rich fulvic acid. Free worldwide shipping always.',
+      'Discover the health benefits of pure, third-party lab-tested Himalayan Shilajit. Rich in fulvic acid and 85+ trace minerals for natural energy, focus, testosterone, and hormone balance.',
     images: ['/images/altai-hero.png'],
   },
   icons: {
@@ -100,7 +103,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`${heading.variable} ${body.variable}`} style={{ background: '#F4F6F4' }}>
+    <html lang="en-US" className={`${heading.variable} ${body.variable}`} style={{ background: '#F4F6F4' }}>
       <body className="font-sans antialiased" style={{ margin: 0 }}>
         <CartProvider>
           <SiteHeader />

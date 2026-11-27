@@ -10,18 +10,18 @@ interface Feature {
 const features: Feature[] = [
   {
     icon: 'droplet',
-    title: '100% Pure Resin',
-    text: 'Never powdered, never diluted, never compromised. Our shilajit stays in its natural resin state — the most bioavailable form nature intended.',
+    title: '100% Pure Shilajit Resin',
+    text: 'Never powdered, never diluted, never compromised. Our sun-dried shilajit stays in its natural resin state — the most bioavailable form nature intended.',
   },
   {
     icon: 'gem',
-    title: '85+ Trace Minerals',
-    text: 'Packed with naturally occurring fulvic acid and ionic minerals like magnesium, zinc and iron to unlock raw daily energy and focus.',
+    title: '85+ Ionic Trace Minerals',
+    text: 'Packed with naturally occurring fulvic acid and humic acid, plus ionic minerals like magnesium, zinc and iron, to support mitochondrial function and unlock natural energy and focus.',
   },
   {
     icon: 'shield',
-    title: 'Third-Party Lab Certified',
-    text: 'Strict third-party laboratory verification, 100% safe, clean, and heavy metal tested. Only batches that pass strict limits are released.',
+    title: 'Third-Party Lab Tested (COA)',
+    text: 'Every gold grade batch is verified by an independent accredited laboratory — heavy metal tested and certified with a published certificate of analysis. Only batches that pass strict limits are released.',
   },
 ]
 
@@ -51,7 +51,7 @@ export function AltaiFeatures() {
             <span className="italic text-[#B08C22]">Proven by Nature.</span>
           </h2>
           <p className="mt-5 text-base text-[#1E2522]/65 sm:text-lg" style={{ textWrap: 'pretty' }}>
-            Three uncompromising standards behind every jar of Altai Shilajit.
+            Three uncompromising standards behind every jar of Altai pure Himalayan shilajit.
           </p>
         </Reveal>
 

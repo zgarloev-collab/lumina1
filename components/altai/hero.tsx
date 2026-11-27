@@ -21,7 +21,7 @@ export function AltaiHero() {
         {/* eslint-disable @next/next/no-img-element */}
         <img
           src="/images/altai-hero.png"
-          alt="Misty snow-capped Altai Mountains with turquoise glacial river in morning light"
+          alt="Pure Himalayan Shilajit resin mountains — misty snow-capped peaks with turquoise glacial river in morning light"
           width={1920}
           height={1080}
           className="altai-hero-zoom size-full object-cover"
@@ -42,7 +42,7 @@ export function AltaiHero() {
           <div className="altai-hero-fade max-w-[44rem]">
             <p className="mb-6 flex items-center gap-3 text-xs font-medium uppercase tracking-[0.24em] text-[#D4AF37]">
               <span className="h-px w-8 bg-[#D4AF37]" />
-              Premium Purified Siberian Mineral Resin
+              Premium Purified Himalayan Mineral Resin
             </p>
 
             <h1
@@ -50,17 +50,17 @@ export function AltaiHero() {
               className="font-serif text-[2.75rem] font-semibold leading-[1.02] text-[#F4F6F4] sm:text-6xl lg:text-[5.25rem]"
               style={{ textWrap: 'balance' }}
             >
-              Altai Pure Shilajit.
+              Pure Himalayan Shilajit Resin.
               <br />
-              <span className="italic text-[#D4AF37]">Raw Energy</span> from the Peaks.
+              <span className="italic text-[#D4AF37]">Natural Energy</span> from the Peaks.
             </h1>
 
             <p
               className="mt-6 max-w-[36rem] text-base leading-relaxed text-[#F4F6F4]/75 sm:text-lg"
               style={{ textWrap: 'pretty' }}
             >
-              85+ ionic minerals and rich fulvic acid complex. Ethically harvested at 3,000 meters in pristine Siberia,
-              laboratory tested for absolute purity.
+              An organic shilajit supplement rich in fulvic acid and 85+ ionic trace minerals. Sun-dried, gold grade, and
+              third-party lab tested (COA) for natural energy, focus and daily hormone balance.
             </p>
 
             <ul className="mt-7 flex flex-wrap gap-2.5" aria-label="Key benefits">

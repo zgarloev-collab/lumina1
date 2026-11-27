@@ -46,31 +46,51 @@ const reviews = [
 
 const faqs = [
   {
-    question: 'What does Altai Shilajit taste like?',
+    question: 'What is Shilajit and what is it good for?',
     answer:
-      'Pure shilajit is earthy, smoky and slightly bitter, with a deep mineral finish — similar to a strong black tea. Dissolving it in warm tea or milk, or adding a little raw honey, softens the flavor beautifully.',
+      'Shilajit is a black-brown mineral resin that forms over centuries in high mountain rock, traditionally used in Ayurveda as an adaptogen. Our pure Himalayan shilajit is rich in fulvic acid, humic acid and 85+ ionic trace minerals that support natural energy and focus, mitochondrial function, and daily mineral replenishment.',
   },
   {
-    question: 'Is it tested for heavy metals and safety?',
+    question: 'What are the main Shilajit benefits for men and women?',
     answer:
-      'Yes. Every batch is purified and then verified by an independent, accredited third-party laboratory for heavy metals (lead, mercury, arsenic and cadmium), microbial contaminants and purity. Only batches that pass strict limits are released, and the certificate of analysis for your batch is available on request.',
+      'For men, shilajit is traditionally used for testosterone support, stamina and endurance. For women, it is valued for hormone balance, anti-aging and skin and hair support, along with help fighting chronic fatigue and brain fog. Both benefit from the fulvic acid and trace-mineral complex. Individual results vary.',
   },
   {
-    question: 'How fast will I feel the energy?',
+    question: 'Shilajit gummies vs. pure resin: which form is best?',
     answer:
-      'Many people notice a gentle, steady lift within 30–60 minutes of their morning cup. The fuller benefits of a mineral-rich routine build with consistent daily use over 2–4 weeks. Individual results vary.',
+      'Pure shilajit resin is the least processed and most bioavailable form, with the highest fulvic acid concentration — the gold standard. Shilajit gummies are a tastier, travel-friendly option but usually contain a lower extract dose. If you want maximum potency, choose resin; if you want convenience, gummies work well.',
   },
   {
-    question: 'How much should I take, and how long does a jar last?',
+    question: 'How to take Shilajit and what is the daily dosage?',
     answer:
-      'Take a pea-sized portion (about 300 mg) once a day. A 30 g jar provides roughly 60–100 servings. If you are pregnant, nursing or taking medication, consult your healthcare provider first.',
+      'Dissolve a pea-sized portion of resin (about 200–500 mg) in warm water, tea or milk once a day, preferably in the morning on an empty stomach. Consistent daily use over 2–4 weeks delivers the fullest benefits. If you are pregnant, nursing or taking medication, consult your healthcare provider first.',
   },
   {
-    question: 'Why does the resin harden or soften?',
+    question: 'Is Shilajit safe? Are there any side effects or heavy metals?',
     answer:
-      "That's the sign of genuine resin. It firms up in cool temperatures and softens with warmth. Store the jar sealed in a cool, dry place away from direct sunlight.",
+      'Purified, third-party lab tested shilajit is considered safe for healthy adults. Raw, unprocessed resin can contain heavy metals, which is why every Altai batch is independently verified for lead, mercury, arsenic and cadmium, with a certificate of analysis (COA) available for each. Mild digestive upset can occur; start with a smaller dose.',
+  },
+  {
+    question: 'How to test if Himalayan Shilajit is pure?',
+    answer:
+      'Genuine resin dissolves fully in warm water leaving no gritty residue, firms up in the cold and softens with warmth, and has an earthy, smoky aroma. The most reliable check is a third-party lab test: always buy brands that publish a certificate of analysis (COA) for heavy metals and fulvic acid content.',
+  },
+  {
+    question: 'Can I take Shilajit with Ashwagandha or Sea Moss?',
+    answer:
+      'Yes — shilajit pairs well with ashwagandha, sea moss and tongkat ali, a popular stack for energy, stress and testosterone support. Together with shilajit they are commonly combined in wellness routines. As with any supplement stack, introduce one at a time and consult your healthcare provider if you take medication.',
   },
 ]
+
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((faq) => ({
+    '@type': 'Question',
+    name: faq.question,
+    acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+  })),
+}
 
 function Stars({ count }: { count: number }) {
   return (
@@ -121,6 +141,7 @@ export function AltaiReviewsFaq() {
 
   return (
     <section className="bg-[#1E2522] py-20 text-[#F4F6F4] lg:py-32" aria-labelledby="altai-reviews-title">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <div className="mx-auto max-w-[1240px] px-5 md:px-8">
         <Reveal className="mx-auto mb-14 max-w-2xl text-center lg:mb-20">
           <p className="mb-5 flex items-center justify-center gap-3 text-xs font-medium uppercase tracking-[0.24em] text-[#D4AF37]">
@@ -165,16 +186,17 @@ export function AltaiReviewsFaq() {
           <Reveal>
             <p className="mb-4 flex items-center gap-3 text-xs font-medium uppercase tracking-[0.24em] text-[#D4AF37]">
               <span className="h-px w-8 bg-[#D4AF37]" />
-              Questions
+              Shilajit FAQ
             </p>
             <h2
               className="font-serif text-[2rem] font-semibold leading-tight text-[#F4F6F4] sm:text-4xl lg:text-[2.75rem]"
               style={{ textWrap: 'balance' }}
             >
-              Everything you <span className="italic text-[#D4AF37]">need to know</span>
+              Shilajit benefits, dosage &amp; <span className="italic text-[#D4AF37]">purity</span>
             </h2>
             <p className="mt-4 text-[15px] leading-relaxed text-[#F4F6F4]/60" style={{ textWrap: 'pretty' }}>
-              Still curious? Our team replies to every message within one business day.
+              Everything US customers ask about pure Himalayan shilajit — answered. Still curious? Our team replies to
+              every message within one business day.
             </p>
           </Reveal>
 
@@ -189,6 +211,10 @@ export function AltaiReviewsFaq() {
                 />
               ))}
             </div>
+            <p className="mt-8 text-sm leading-relaxed text-[#F4F6F4]/55" style={{ textWrap: 'pretty' }}>
+              <span className="font-medium text-[#F4F6F4]/80">Synergy note:</span> our resin pairs well with ashwagandha,
+              sea moss and tongkat ali — a favorite daily stack for natural energy, hormone balance and endurance.
+            </p>
           </Reveal>
         </div>
 

@@ -10,12 +10,12 @@ const steps = [
   },
   {
     title: 'Dissolve',
-    text: 'Stir it into a glass of warm filtered water, herbal tea, or morning milk. Watch it instantly transform into a golden, bioavailable mineral elixir.',
+    text: 'Stir it into a glass of warm filtered water, herbal tea, or morning milk. Watch it instantly transform into a golden, high-bioavailability mineral elixir.',
     meta: 'Warm, never boiling',
   },
   {
     title: 'Restore',
-    text: 'Drink it first thing in the morning on an empty stomach to unlock sustained, all-day clean energy, sharp mental focus, and immune support.',
+    text: 'Drink it first thing in the morning on an empty stomach to unlock sustained stamina and endurance, all-day clean energy, sharp mental focus, and immune support.',
     meta: 'Morning · empty stomach',
   },
 ]
@@ -41,7 +41,7 @@ export function AltaiRitual() {
               {/* eslint-disable @next/next/no-img-element */}
               <img
                 src="/images/product-jar.png"
-                alt="Premium black glass jar of Altai Shilajit resin on a frosted stone surface in warm morning light"
+                alt="Pure Himalayan Shilajit resin jar in black glass with matte black lid, rich in fulvic acid, on a frosted stone surface in warm morning light"
                 width={1024}
                 height={820}
                 loading="lazy"
