@@ -12,7 +12,7 @@ import { useCart, formatPrice } from './cart-context'
  * no freezing.
  */
 
-const PAYMENT_LINK_50G = 'https://buy.stripe.com/00waEX8z37AA3p7baEdby00'
+const PAYMENT_LINK_50G = 'https://buy.stripe.com/dRm28rdTncUU8Jr4Mgdby03'
 
 function getCheckoutUrl(items: { variantId: string }[]): string | null {
   if (items.length === 0) return null
